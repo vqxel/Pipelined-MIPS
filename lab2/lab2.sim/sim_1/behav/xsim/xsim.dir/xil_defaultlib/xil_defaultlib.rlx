@@ -1,0 +1,16 @@
+0.7
+2020.2
+Nov  8 2024
+22:36:55
+/home/rezq/eecs112l/lab2/lab2.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,,,,,,,
+/home/rezq/eecs112l/lab2/lab2.srcs/sim_1/imports/lab2_files/tb_mips_32.v,1760922621,verilog,,,,tb_mips_32,,,,,,,,
+/home/rezq/eecs112l/lab2/lab2.srcs/sources_1/imports/lab2_files/ALU.v,1761098419,verilog,,/home/rezq/eecs112l/lab2/lab2.srcs/sources_1/imports/lab2_files/ALUControl.v,,ALU,,,,,,,,
+/home/rezq/eecs112l/lab2/lab2.srcs/sources_1/imports/lab2_files/ALUControl.v,1760927938,verilog,,/home/rezq/eecs112l/lab2/lab2.srcs/sources_1/imports/lab2_files/control.v,,ALUControl,,,,,,,,
+/home/rezq/eecs112l/lab2/lab2.srcs/sources_1/imports/lab2_files/control.v,1760929537,verilog,,/home/rezq/eecs112l/lab2/lab2.srcs/sources_1/imports/lab2_files/data_memory.v,,control,,,,,,,,
+/home/rezq/eecs112l/lab2/lab2.srcs/sources_1/imports/lab2_files/data_memory.v,1761107394,verilog,,/home/rezq/eecs112l/lab2/lab2.srcs/sources_1/imports/lab2_files/datapath.v,,data_memory,,,,,,,,
+/home/rezq/eecs112l/lab2/lab2.srcs/sources_1/imports/lab2_files/datapath.v,1760934590,verilog,,/home/rezq/eecs112l/lab2/lab2.srcs/sources_1/imports/lab2_files/instruction_mem.v,,datapath,,,,,,,,
+/home/rezq/eecs112l/lab2/lab2.srcs/sources_1/imports/lab2_files/instruction_mem.v,1760918360,verilog,,/home/rezq/eecs112l/lab2/lab2.srcs/sources_1/imports/lab2_files/mips_32.v,,instruction_mem,,,,,,,,
+/home/rezq/eecs112l/lab2/lab2.srcs/sources_1/imports/lab2_files/mips_32.v,1697473411,verilog,,/home/rezq/eecs112l/lab2/lab2.srcs/sources_1/imports/lab2_files/mux2.v,,mips_32,,,,,,,,
+/home/rezq/eecs112l/lab2/lab2.srcs/sources_1/imports/lab2_files/mux2.v,1697473420,verilog,,/home/rezq/eecs112l/lab2/lab2.srcs/sources_1/imports/lab2_files/register_file.v,,mux2,,,,,,,,
+/home/rezq/eecs112l/lab2/lab2.srcs/sources_1/imports/lab2_files/register_file.v,1697473430,verilog,,/home/rezq/eecs112l/lab2/lab2.srcs/sources_1/imports/lab2_files/sign_extend.v,,register_file,,,,,,,,
+/home/rezq/eecs112l/lab2/lab2.srcs/sources_1/imports/lab2_files/sign_extend.v,1697473442,verilog,,/home/rezq/eecs112l/lab2/lab2.srcs/sim_1/imports/lab2_files/tb_mips_32.v,,sign_extend,,,,,,,,

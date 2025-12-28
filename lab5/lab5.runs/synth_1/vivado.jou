@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Wed Dec  3 15:02:21 2025
+# Process ID         : 13380
+# Current directory  : /home/rezq/Documents/eecs/112l/lab5/lab5.runs/synth_1
+# Command line       : vivado -log behav_counter.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source behav_counter.tcl
+# Log file           : /home/rezq/Documents/eecs/112l/lab5/lab5.runs/synth_1/behav_counter.vds
+# Journal file       : /home/rezq/Documents/eecs/112l/lab5/lab5.runs/synth_1/vivado.jou
+# Running On         : dhcp-172-31-246-106.mobile.uci.edu
+# Platform           : unknown
+# Operating System   : unknown
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13700H
+# CPU Frequency      : 758.821 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 16423 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 25013 MB
+# Available Virtual  : 19854 MB
+#-----------------------------------------------------------
+source behav_counter.tcl -notrace

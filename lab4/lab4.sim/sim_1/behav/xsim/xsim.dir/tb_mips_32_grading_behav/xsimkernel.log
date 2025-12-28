@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_mips_32_grading_behav/xsimk -simmode gui -wdb tb_mips_32_grading_behav.wdb -simrunnum 0 -socket 41505
+Design successfully loaded
+Design Loading Memory Usage: 402500 KB (Peak: 402500 KB)
+Design Loading CPU Usage: 1320 ms
+Simulation completed
+Simulation Memory Usage: 488596 KB (Peak: 541768 KB)
+Simulation CPU Usage: 1330 ms

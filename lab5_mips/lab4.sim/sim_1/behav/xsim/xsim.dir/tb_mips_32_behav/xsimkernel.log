@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_mips_32_behav/xsimk -simmode gui -wdb tb_mips_32_behav.wdb -simrunnum 0 -socket 48867
+Design successfully loaded
+Design Loading Memory Usage: 402500 KB (Peak: 402500 KB)
+Design Loading CPU Usage: 1310 ms
